@@ -20,43 +20,19 @@ Antes de correr en el teléfono agrega los permisos de Android/iOS (ver instrucc
 ### Captura 2
 ![Cap2](Capturas/Cap2.png)
 
-## Ronda 1
-### R1_Rojo
-![r1_rojo](Capturas/r1_rojo.png)
-### R1_Verde
-![r1_verde](Capturas/r1_verde.png)
-
-## Ronda 2
-### R2_Rojo
-![r2_rojo](Capturas/r2_rojo.png)
-### R2_Verde
-![r2_verde](Capturas/r2_verde.png)
-
-## Ronda 3
-### R3_Rojo
-![r3_rojo](Capturas/r3_rojo.png)
-### R3_Verde
-![r3_verde](Capturas/r3_verde.png)
-
-## Ronda 4
-### R4_Rojo
-![r4_rojo](Capturas/r4_rojo.png)
-### R4_Verde
-![r4_verde](Capturas/r4_verde.png)
-
-## Ronda 5
-### R5_Rojo
-![r5_rojo](Capturas/r5_rojo.png)
-### R5_Verde
-![r5_verde](Capturas/r5_verde.png)
-
-## Ronda 6
-### R6_rojo
-![r6_rojo](Capturas/r6_rojo.png)
-### R6_verde
-![r6_verde](Capturas/r6_verde.png)
-
-## Ronda 7
-
-### R7_Verde
-![r7_verde](Capturas/r7_verde.png)
+![tests](dolores_ar/Capturas/tests.png)
+![Cap1](dolores_ar/Capturas/Cap1.png)
+![Cap2](dolores_ar/Capturas/Cap2.png)
+![r1_rojo](dolores_ar/Capturas/r1_rojo.png)
+![r1_verde](dolores_ar/Capturas/r1_verde.png)
+![r2_rojo](dolores_ar/Capturas/r2_rojo.png)
+![r2_verde](dolores_ar/Capturas/r2_verde.png)
+![r3_rojo](dolores_ar/Capturas/r3_rojo.png)
+![r3_verde](dolores_ar/Capturas/r3_verde.png)
+![r4_rojo](dolores_ar/Capturas/r4_rojo.png)
+![r4_verde](dolores_ar/Capturas/r4_verde.png)
+![r5_rojo](dolores_ar/Capturas/r5_rojo.png)
+![r5_verde](dolores_ar/Capturas/r5_verde.png)
+![r6_rojo](dolores_ar/Capturas/r6_rojo.png)
+![r6_verde](dolores_ar/Capturas/r6_verde.png)
+![r7_verde](dolores_ar/Capturas/r7_verde.png)
