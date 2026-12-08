@@ -12,51 +12,51 @@ Antes de correr en el teléfono agrega los permisos de Android/iOS (ver instrucc
 ## Evidencias
 
 ### Pruebas (flutter test)
-![tests](Capturas/tests.png)
+![tests](capturas/tests.png)
 
 ### Captura 1
-![Cap1](Capturas/Cap1.png)
+![Cap1](capturas/Cap1.png)
 
 ### Captura 2
-![Cap2](Capturas/Cap2.png)
+![Cap2](capturas/Cap2.png)
 
 ## Ronda 1
 ### R1_Rojo
-![r1_rojo](Capturas/r1_rojo.png)
+![r1_rojo](capturas/r1_rojo.png)
 ### R1_Verde
-![r1_verde](Capturas/r1_verde.png)
+![r1_verde](capturas/r1_verde.png)
 
 ## Ronda 2
 ### R2_Rojo
-![r2_rojo](Capturas/r2_rojo.png)
+![r2_rojo](capturas/r2_rojo.png)
 ### R2_Verde
-![r2_verde](Capturas/r2_verde.png)
+![r2_verde](capturas/r2_verde.png)
 
 ## Ronda 3
 ### R3_Rojo
-![r3_rojo](Capturas/r3_rojo.png)
+![r3_rojo](capturas/r3_rojo.png)
 ### R3_Verde
-![r3_verde](Capturas/r3_verde.png)
+![r3_verde](capturas/r3_verde.png)
 
 ## Ronda 4
 ### R4_Rojo
-![r4_rojo](Capturas/r4_rojo.png)
+![r4_rojo](capturas/r4_rojo.png)
 ### R4_Verde
-![r4_verde](Capturas/r4_verde.png)
+![r4_verde](capturas/r4_verde.png)
 
 ## Ronda 5
 ### R5_Rojo
-![r5_rojo](Capturas/r5_rojo.png)
+![r5_rojo](capturas/r5_rojo.png)
 ### R5_Verde
-![r5_verde](Capturas/r5_verde.png)
+![r5_verde](capturas/r5_verde.png)
 
 ## Ronda 6
 ### R6_rojo
-![r6_rojo](Capturas/r6_rojo.png)
+![r6_rojo](capturas/r6_rojo.png)
 ### R6_verde
-![r6_verde](Capturas/r6_verde.png)
+![r6_verde](capturas/r6_verde.png)
 
 ## Ronda 7
 
 ### R7_Verde
-![r7_verde](Capturas/r7_verde.png)
+![r7_verde](capturas/r7_verde.png)
